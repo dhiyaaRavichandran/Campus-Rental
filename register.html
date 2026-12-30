@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | CampusRent</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="db.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header id="site-header"></header>
+    <main class="auth-wrap">
+        <section class="auth-card">
+            <span class="eyebrow">Join the community</span>
+            <h1>Create your account</h1>
+            <p class="muted">
+                Use your details to get started with campus sharing.
+            </p>
+            <form id="register-form" class="form">
+                <label>
+                    Full name
+                    <input
+                        id="name"
+                        required
+                        placeholder="Your name">
+                </label>
+                <label>
+                    College email
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                        placeholder="you@example.com">
+                </label>
+                <label>
+                    College name
+                    <input
+                        id="college"
+                        required
+                        placeholder="Your college">
+                </label>
+                <label>
+                    Password
+                    <input
+                        type="password"
+                        id="password"
+                        minlength="6"
+                        required
+                        placeholder="At least 6 characters">
+                </label>
+                <p class="error" id="form-error"></p>
+                <button class="btn primary full">
+                    Create account
+                </button>
+            </form>
+            <p class="auth-switch">
+                Already registered?
+                <a href="login.html">Login</a>
+            </p>
+        </section>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

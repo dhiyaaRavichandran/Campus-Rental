@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CampusRent</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="db.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header id="site-header"></header>
+    <main class="auth-wrap">
+        <section class="auth-card">
+            <span class="eyebrow">Welcome back</span>
+            <h1>Login to CampusRent</h1>
+            <p class="muted">
+                Sign in to manage your rentals and bookings.
+            </p>
+            <form id="login-form" class="form">
+                <label>
+                    Email address
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                        placeholder="you@example.com">
+                </label>
+                <label>
+                    Password
+                    <input
+                        type="password"
+                        id="password"
+                        required
+                        placeholder="Enter your password">
+                </label>
+                <p class="error" id="form-error"></p>
+                <button class="btn primary full">
+                    Login
+                </button>
+            </form>
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Create account</a>
+            </p>
+        </section>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

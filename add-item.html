@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>List an item | CampusRent</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="db.js" defer></script>
+        <script src="app.js" defer></script>
+    </head>
+    <body>
+        <header id="site-header"></header>
+        <main class="container page narrow">
+            <div class="page-title">
+                <span class="eyebrow">Give your items a second life</span>
+                <h1>List an item</h1>
+                <p>Share an academic item with students who may need it.</p>
+            </div>
+            <form id="add-form" class="panel form">
+                <label>
+                    Item name
+                    <input id="item-name" required placeholder="e.g. Engineering Mathematics">
+                </label>
+                <div class="two-col">
+                    <label>
+                        Category
+                        <select id="item-category">
+                            <option>Books</option>
+                            <option>Electronics</option>
+                            <option>Lab Equipment</option>
+                            <option>Study Materials</option>
+                        </select>
+                    </label>
+                    <label>
+                        Rental price per day (₹)
+                        <input id="price" type="number" min="1" required placeholder="e.g. 25">
+                    </label>
+                </div>
+                <div class="two-col">
+                    <label>
+                        Condition
+                        <select id="condition">
+                            <option>Like new</option>
+                            <option>Good</option>
+                            <option>Used</option>
+                        </select>
+                    </label>
+                    <label>
+                        Image URL (optional)
+                        <input id="image" type="url" placeholder="https://...">
+                    </label>
+                </div>
+                <label>
+                    Description
+                    <textarea id="description" rows="5" required placeholder="Describe the item and its condition..."></textarea>
+                </label>
+                <p class="error" id="form-error"></p>
+                <button class="btn primary">Publish listing</button>
+                <small class="hint">You must be logged in to publish an item.</small>
+            </form>
+        </main>
+        <footer id="site-footer"></footer>
+    </body>
+</html>
